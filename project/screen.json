@@ -1,0 +1,24 @@
+{
+  "slug": "home",
+  "config": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "title",
+        "type": "heading",
+        "text": "Ваш экран с сервера"
+      },
+      {
+        "id": "info",
+        "type": "text",
+        "text": "Это конфигурация BDUI, а не произвольный HTML."
+      },
+      {
+        "id": "next",
+        "type": "button",
+        "text": "Каталог",
+        "action_screen": "catalog"
+      }
+    ]
+  }
+}
